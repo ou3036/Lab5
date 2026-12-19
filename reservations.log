@@ -1,0 +1,19 @@
+2026-12-19 16:36:28,621 - INFO - Réservation confirmée pour Amina (2 places).
+2026-12-19 16:36:28,622 - INFO - Réservation confirmée pour Youssef (2 places).
+2026-12-19 16:36:28,623 - ERROR - Échec de réservation pour 'Sara' : Capacité dépassée.
+2026-12-19 16:36:28,624 - ERROR - Échec de réservation pour '' : Nom du client requis.
+2026-12-19 16:36:28,625 - ERROR - Échec de réservation pour 'Omar' : Nombre de places invalide.
+2026-12-19 16:36:40,329 - INFO - Réservation confirmée pour Amina (2 places).
+2026-12-19 16:36:40,330 - INFO - Réservation confirmée pour Youssef (2 places).
+2026-12-19 16:36:40,331 - ERROR - Échec de réservation pour 'Sara' : Capacité dépassée.
+2026-12-19 16:36:40,331 - ERROR - Échec de réservation pour '' : Nom du client requis.
+2026-12-19 16:36:40,331 - ERROR - Échec de réservation pour 'Omar' : Nombre de places invalide.
+2026-12-19 16:36:56,192 - INFO - Réservation confirmée pour Amina (4 places).
+2026-12-19 16:36:56,193 - ERROR - Échec de réservation pour 'Youssef' : Capacité dépassée.
+2026-12-19 16:36:56,193 - INFO - Réservation confirmée pour Amina (3 places).
+2026-12-19 16:36:56,194 - INFO - Réservation confirmée pour Youssef (2 places).
+2026-12-19 16:36:56,194 - ERROR - Échec de réservation pour '' : Nom du client requis.
+2026-12-19 16:36:56,195 - ERROR - Échec de réservation pour '' : Nom du client requis.
+2026-12-19 16:36:56,195 - ERROR - Échec de réservation pour 'Amina' : Nombre de places invalide.
+2026-12-19 16:36:56,196 - ERROR - Échec de réservation pour 'Amina' : Nombre de places invalide.
+2026-12-19 16:36:56,196 - INFO - Réservation confirmée pour Amina (2 places).

@@ -1,0 +1,10 @@
+2026-12-19 17:20:39,663 - ERROR - Ligne 2 : le prix doit être numérique.
+2026-12-19 17:21:00,186 - ERROR - Ligne 2 : le prix doit être numérique.
+2026-12-19 17:25:07,454 - ERROR - Ligne 1 : exactement 3 colonnes sont attendues.
+2026-12-19 17:25:34,333 - ERROR - Ligne 1 : exactement 3 colonnes sont attendues.
+2026-12-19 17:27:09,443 - ERROR - Ligne 1 : exactement 3 colonnes sont attendues.
+2026-12-19 17:27:09,452 - ERROR - Ligne 1 : exactement 3 colonnes sont attendues.
+2026-12-19 17:27:09,465 - ERROR - Le fichier 'fichier_inexistant.csv' est introuvable.
+2026-12-19 17:27:09,488 - ERROR - Ligne 1 : le prix doit être strictement positif.
+2026-12-19 17:27:09,497 - ERROR - Ligne 1 : le prix doit être numérique.
+2026-12-19 17:27:09,507 - ERROR - Ligne 1 : le prix doit être strictement positif.
